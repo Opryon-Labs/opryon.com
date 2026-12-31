@@ -49,18 +49,18 @@ export const ownProducts: Project[] = [
     hrefLabel: 'thegympilot.com',
   },
   {
-    name: 'AstraBill',
+    name: 'TwinTill',
     kind: 'SaaS — live',
     summary:
-      'Billing and expense management for small and mid-size Indian businesses. Invoicing, GST compliance, and expense reporting in one place.',
+      'GST billing and stock for Indian shops and small businesses. Make a bill, and the stock and the customer’s balance update with it.',
     hardPart: {
       label: 'The hard part',
       detail:
-        'GST is not a checkbox. Rates differ by item, place of supply changes the tax split, and a malformed invoice is a compliance problem, not a UI bug. We encoded the rules so the owner never has to think about them — and built payment collection on Razorpay around it.',
+        'GST is not a checkbox. Rates differ by item, place of supply changes the tax split, and a malformed invoice is a compliance problem, not a UI bug. We encoded the rules so the owner doesn’t have to look them up for every bill.',
     },
-    stack: ['React', 'Node.js', 'TypeScript', 'Razorpay'],
-    href: 'https://astrabill.com',
-    hrefLabel: 'astrabill.com',
+    stack: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    href: 'https://twintill.com',
+    hrefLabel: 'twintill.com',
   },
   {
     name: 'FuelPulse',

@@ -16,13 +16,13 @@ const projects = [
     accent: '#00f0ff',
   },
   {
-    title: 'AstraBill',
+    title: 'TwinTill',
     category: 'SaaS Product',
     description:
-      'Automated billing and expense management system designed for small and mid-size Indian businesses. Simplifies invoicing, GST compliance, and expense reporting in one clean interface.',
-    tags: ['React', 'Node.js', 'TypeScript', 'Razorpay'],
-    href: 'https://astrabill.com',
-    label: 'astrabill.com',
+      'GST billing and stock software for Indian shops and small businesses. Make a bill, and the stock and the customer’s balance update with it.',
+    tags: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    href: 'https://twintill.com',
+    label: 'twintill.com',
     accent: '#00ff88',
   },
   {

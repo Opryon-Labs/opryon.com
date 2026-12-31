@@ -8,7 +8,7 @@ _Positioning, page architecture, and draft copy. Written July 2026._
 
 You said "I can build anything, I don't want to pick a niche." Fine — you don't have to.
 
-But I read your `Work.tsx`. Your portfolio is **GymPilot, AstraBill, FuelPulse, and your own portfolio site**. Those are not client projects. Those are *your own products*, all live, all running right now.
+But I read your `Work.tsx`. Your portfolio is **GymPilot, TwinTill, FuelPulse, and your own portfolio site**. Those are not client projects. Those are *your own products*, all live, all running right now.
 
 That is not a weak portfolio. That is the strongest thing on your site and it's presented as if it were a list of logos.
 
@@ -79,9 +79,9 @@ Why it works: it makes a falsifiable claim in the first 8 words. Everything else
 ### 2 — The work (moved up, given real weight)
 Not a tile grid. One block per product, with the thing nobody else can claim: **it's live, go look.**
 
-For each — GymPilot, AstraBill, FuelPulse:
+For each — GymPilot, TwinTill, FuelPulse:
 - What it does, in one plain sentence
-- The hard problem you actually solved (GymPilot: WhatsApp renewal reminders that get opened. AstraBill: GST compliance that doesn't need an accountant. FuelPulse: estimating calories for dal and sabzi from plain text.)
+- The hard problem you actually solved (GymPilot: WhatsApp renewal reminders that get opened. TwinTill: GST compliance that doesn't need an accountant. FuelPulse: estimating calories for dal and sabzi from plain text.)
 - The stack, small and quiet
 - **A live link, labelled as a live link**
 

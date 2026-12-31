@@ -6,7 +6,7 @@ import Footer from '@/components/Footer';
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'Opryon Labs is an engineering team based in Roorkee, India. Founded by Asmit Tyagi in 2024, we build AI-powered applications and SaaS products — GymPilot, AstraBill, FuelPulse, and Ekaya Fresh Food Hub.',
+    'Opryon Labs is an engineering team based in Roorkee, India. Founded by Asmit Tyagi in 2024, we build AI-powered applications and SaaS products — GymPilot, TwinTill, FuelPulse, and Ekaya Fresh Food Hub.',
   alternates: {
     canonical: 'https://www.opryon.com/about',
   },
@@ -25,9 +25,9 @@ const products = [
     url: 'https://thegympilot.com',
   },
   {
-    name: 'AstraBill',
-    description: 'Billing and expense management built for Indian SMBs',
-    url: 'https://astrabill.com',
+    name: 'TwinTill',
+    description: 'GST billing and stock for Indian shops and small businesses',
+    url: 'https://twintill.com',
   },
   {
     name: 'FuelPulse',
@@ -107,7 +107,7 @@ export default function AboutPage() {
             </p>
             <p>
               We started building products that fill those gaps. GymPilot for gym owners.
-              AstraBill for small business billing. FuelPulse for fitness tracking with Indian
+              TwinTill for small business billing. FuelPulse for fitness tracking with Indian
               food. Ekaya Fresh Food Hub for a home kitchen that needed to take orders online.
               Each one designed from scratch for the Indian context, not ported from a Western
               template.

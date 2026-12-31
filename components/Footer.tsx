@@ -56,7 +56,7 @@ export default function Footer() {
             <ul className="space-y-2">
               {[
                 { label: 'GymPilot', href: 'https://thegympilot.com' },
-                { label: 'AstraBill', href: 'https://astrabill.com' },
+                { label: 'TwinTill', href: 'https://twintill.com' },
                 { label: 'FuelPulse', href: 'https://fuelpulse.in' },
                 { label: 'Ekaya Fresh Food Hub', href: 'https://ekayafoods.com' },
               ].map((link) => (

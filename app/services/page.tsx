@@ -91,8 +91,8 @@ const services = [
       'Email and notification automation',
       'Integration between your tools (CRM, billing, inventory)',
     ],
-    example: 'AstraBill — automated GST-compliant billing and payment follow-up',
-    exampleUrl: 'https://astrabill.com',
+    example: 'TwinTill — GST billing that updates stock and customer balances on its own',
+    exampleUrl: 'https://twintill.com',
   },
   {
     number: '06',

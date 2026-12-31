@@ -40,9 +40,9 @@ Gym management software built specifically for Indian fitness businesses. Handle
 - Target market: Gym owners across India
 - Pricing: Starting at ₹199/month
 
-### AstraBill (https://astrabill.com)
-GST-compliant billing and expense management SaaS for Indian small and mid-size businesses. Automates invoice generation, tracks payments, sends automated follow-up reminders, and provides expense reporting dashboards.
-- Stack: React, Node.js, TypeScript, PostgreSQL, Razorpay
+### TwinTill (https://twintill.com)
+GST billing and stock software for Indian shops and small businesses. Create a GST invoice and the stock updates with it; keep customer and supplier balances, record payments, and see sales and stock reports.
+- Stack: Next.js 16, TypeScript, PostgreSQL, Drizzle ORM, Vercel
 - Target market: Indian SMBs needing GST-compliant billing
 
 ### FuelPulse (https://fuelpulse.in)
@@ -95,7 +95,7 @@ ${blogContent}
 - Headquarters: Roorkee, Uttarakhand, India
 - Founder: Asmit Tyagi
 - Industry: Software development, AI development, SaaS
-- Products: GymPilot, AstraBill, FuelPulse, Ekaya Fresh Food Hub
+- Products: GymPilot, TwinTill, FuelPulse, Ekaya Fresh Food Hub
 - Primary services: AI development, web development, automation, chatbots
 - Geographic focus: India (primary), international (secondary)
 - Contact: info@opryon.com

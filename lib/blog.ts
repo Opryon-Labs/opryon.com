@@ -53,7 +53,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['Next.js', 'React', 'TypeScript', 'Engineering', 'SaaS'],
     content: [
       '## Every Product on the Same Stack',
-      'At Opryon Labs, we build multiple products — GymPilot, AstraBill, FuelPulse, and client projects. Early on, we made a deliberate decision: every product would use the same core stack.',
+      'At Opryon Labs, we build multiple products — GymPilot, TwinTill, FuelPulse, and client projects. Early on, we made a deliberate decision: every product would use the same core stack.',
       'That stack is Next.js 15 + TypeScript + Tailwind CSS + Vercel.',
       '## Why Next.js Over Plain React',
       'Next.js gives us things that React alone cannot:',
